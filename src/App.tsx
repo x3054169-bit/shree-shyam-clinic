@@ -157,7 +157,7 @@ export default function App() {
         <div className="absolute inset-0 -z-10">
           <img 
             src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?q=80&w=1074&auto=format&fit=crop" 
-            alt="Clinic Interior" 
+            alt="Modern Dental and Aesthetic Clinic Interior in Indore" 
             className="w-full h-full object-cover opacity-10 grayscale"
             referrerPolicy="no-referrer"
           />
@@ -236,7 +236,7 @@ export default function App() {
                 <div className="aspect-video relative overflow-hidden">
                   <img 
                     src={service.image} 
-                    alt={service.title} 
+                    alt={`${service.title} treatment at Shree Shyam Clinic Indore`} 
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     referrerPolicy="no-referrer"
                   />
@@ -266,7 +266,7 @@ export default function App() {
               <div className="aspect-[4/5] bg-slate-100 rounded-[3rem] overflow-hidden relative z-10 shadow-2xl">
                 <img 
                   src="https://images.pexels.com/photos/5738735/pexels-photo-5738735.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" 
-                  alt={CLINIC_INFO.doctor} 
+                  alt={`${CLINIC_INFO.doctor} - Best Cosmetic Dentist and Cosmetologist in Indore`} 
                   className="w-full h-full object-cover" 
                   referrerPolicy="no-referrer" 
                 />
